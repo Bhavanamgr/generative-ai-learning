@@ -2,7 +2,7 @@
 
 Welcome to my Generative AI learning repository!
 
-I created this repository to document my journey of learning Generative AI using Python and building practical AI applications.
+I created this repository to document my journey of learning Generative AI using Python and building practical AI applications step by step.
 
 ## 🎯 Learning Goals
 
@@ -11,7 +11,7 @@ I created this repository to document my journey of learning Generative AI using
 - Work with local AI models using Ollama.
 - Explore Prompt Engineering.
 - Learn LangChain and RAG.
-- Build practical GenAI projects.
+- Build practical GenAI applications.
 
 ## 🛠️ Technologies
 
@@ -32,18 +32,28 @@ I created this repository to document my journey of learning Generative AI using
 
 **Folder:** `03_Ollama/`
 
+### 2. Recipe Chatbot
+
+- Built a recipe assistant using Python and Ollama.
+- Accepts food-related questions.
+- Suggests recipes and cooking instructions.
+- Maintains conversation history during a session.
+
+**Folder:** `03_recipe_chatbot/`
+
 ## 📖 Topics to Explore
 
 - Generative AI Fundamentals
 - Large Language Models
 - Prompt Engineering
 - LangChain
+- Embeddings and Vector Databases
 - Retrieval-Augmented Generation (RAG)
 - GenAI Application Development
 
 ## 🌱 My Goal
 
-To become a Python Full Stack Developer with Generative AI skills by continuously learning, practising and building real-world projects.
+To become a Python Full Stack Developer with Generative AI skills by continuously learning, practising and building real-world applications.
 
 ---
 
